@@ -1,1 +1,2 @@
-how this works internally 
+What types of people you hire. 
+
